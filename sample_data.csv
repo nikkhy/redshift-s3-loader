@@ -1,0 +1,6 @@
+event_id,event_date,event_timestamp,product_id,marketplace_id,seller_id,event_type,old_price,new_price,competitor_price,algo_confidence,price_source
+e001,2026-06-15,2026-06-15 10:30:00,PROD001,1,SELL001,price_change,29.99,24.99,23.99,0.9200,algorithm
+e002,2026-06-15,2026-06-15 11:00:00,PROD002,1,SELL002,competitor_match,49.99,45.99,44.99,0.8500,algorithm
+e003,2026-06-15,2026-06-15 14:20:00,PROD001,2,SELL001,algo_recommendation,31.99,28.99,27.99,0.7800,rule_based
+e004,2026-06-16,2026-06-16 09:15:00,PROD003,1,SELL003,price_change,15.99,12.99,12.49,0.9500,algorithm
+e005,2026-06-16,2026-06-16 16:45:00,PROD002,1,SELL002,manual_override,45.99,42.99,,0.0000,manual_override
