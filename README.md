@@ -1,14 +1,10 @@
 # Redshift S3 Loader
 
-A Python utility for loading data from S3 into Amazon Redshift using the COPY command. Built to automate common data ingestion patterns: manifest-based loading, error handling with STL_LOAD_ERRORS inspection, and idempotent loads using staging tables.
-
-## Motivation
-
-While working Redshift and QuickSight support cases, I frequently helped customers debug COPY command failures, manifest issues, and data type mismatches. I built this tool to streamline and automate the loading patterns I was repeatedly guiding customers through.
+A Python utility for loading data from S3 into Amazon Redshift using the COPY command. Built to automate common data ingestion patterns: S3 file loading, error handling with STL_LOAD_ERRORS inspection, and idempotent loads using staging tables.
 
 ## Features
 
-- **Manifest-based COPY**: Generates and uploads S3 manifests for controlled multi-file loads
+- **S3 to Redshift COPY**: Loads data directly from S3 files into Redshift tables
 - **Staging table pattern**: Loads into a temp staging table first, then upserts into the target to prevent duplicates
 - **Error inspection**: Queries STL_LOAD_ERRORS after failures and surfaces the root cause
 - **Dry-run mode**: Generates the COPY command without executing, useful for validation
