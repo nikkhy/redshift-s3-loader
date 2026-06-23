@@ -1,6 +1,6 @@
 # Redshift S3 Loader
 
-A Python utility for loading data from S3 into Amazon Redshift using the COPY command. Built to automate common data ingestion patterns: S3 file loading, error handling with STL_LOAD_ERRORS inspection, and idempotent loads using staging tables.
+A Python utility for loading data from S3 into Amazon Redshift using the COPY command. Built to simplify common data ingestion patterns: S3 file loading, error handling with STL_LOAD_ERRORS inspection, and idempotent loads using staging tables.
 
 ## Features
 
