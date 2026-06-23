@@ -1,8 +1,8 @@
 """
 Redshift S3 Loader
 
-Automates S3-to-Redshift data loading using COPY with manifest support,
-staging table upserts, and STL_LOAD_ERRORS inspection on failure.
+Loads data from S3 into Redshift using COPY with staging table upserts
+and STL_LOAD_ERRORS inspection on failure.
 """
 
 import json
